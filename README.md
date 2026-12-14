@@ -1,59 +1,226 @@
+
+<!-- ================= HERO SECTION ================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=220&section=header&text=YOUR_NAME&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=YOUR_ROLE&descAlignY=58" alt="YOUR_NAME, YOUR_ROLE" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090979,50:00D4FF,100:7B2FF7&text=SWAYANSU%20RANJAN%20PRADHAN&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Backend%20Engineer%20%7C%20ML%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B;I+build+reliable%2C+user-friendly+software;Always+learning+something+new" alt="I build reliable, user-friendly software" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Universe+%F0%9F%8C%8C;Building+the+Future+with+Python+%F0%9F%90%8D;Backend+Development+%7C+APIs+%7C+Databases;Exploring+Machine+Learning+%26+AI+%F0%9F%A4%96;Turning+Ideas+into+Real+Projects+%F0%9F%9A%80" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge)](https://YOUR_WEBSITE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+<br/>
+
+<a href="https://github.com/SwayansuRanjanPradhan">
+<img src="https://komarev.com/ghpvc/?username=SwayansuRanjanPradhan&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge" />
+</a>
+
+<a href="https://github.com/SwayansuRanjanPradhan?tab=followers">
+<img src="https://img.shields.io/github/followers/SwayansuRanjanPradhan?label=FOLLOWERS&style=for-the-badge&color=7B2FF7&logo=github" />
+</a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+<!-- ================= ABOUT ME ================= -->
 
-```yaml
-name: YOUR_NAME
-location: YOUR_CITY
-working_on: YOUR_PROJECT
-learning: WHAT_YOU_ARE_LEARNING
-open_to: internships, jobs, collaboration
-ask_me_about: YOUR_TOPICS
+<h2 align="center">⚡ WHO AM I?</h2>
+
+<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+
+```python
+class Developer:
+
+    def __init__(self):
+        self.name = "Swayansu Ranjan Pradhan"
+        self.role = "Python Developer"
+        self.company = "iKonTel Solutions Pvt. Ltd."
+        self.language = ["Python", "SQL", "JavaScript"]
+        self.interests = [
+            "Backend Development",
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Data Science"
+        ]
+        self.goal = "Become an ML Engineer"
+
+    def say_hello(self):
+        print("Thanks for visiting my profile!")
+
+me = Developer()
+me.say_hello()
 ```
 
-## 🛠️ Tech Stack
+<br clear="right"/>
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+<h2 align="center">🛠️ TECHNOLOGIES & TOOLS</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,mysql,git,github,vscode" alt="Python, Java, JavaScript, HTML, CSS, React, Node.js, MySQL, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,java,js" />
 </p>
 
-## 📌 Featured Projects
+<h3 align="center">⚙️ Backend Development</h3>
 
-| Project | Description | Tech |
-|---|---|---|
-| [**Project One**](https://github.com/YOUR_USERNAME/REPO_1) | What problem it solves | React, Node.js |
-| [**Project Two**](https://github.com/YOUR_USERNAME/REPO_2) | What problem it solves | Python |
-| [**Project Three**](https://github.com/YOUR_USERNAME/REPO_3) | What problem it solves | Java, MySQL |
+<p align="center">
+<img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs" />
+</p>
 
-## 📊 GitHub Activity
+<h3 align="center">🗄️ Database & Storage</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" />
+</p>
+
+<h3 align="center">📊 Data Science & AI</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,pytorch" />
+</p>
+
+<h3 align="center">🔧 Development Tools</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux" />
+</p>
+
+---
+
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SwayansuRanjanPradhan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7B2FF7&text_color=FFFFFF&rank_icon=github" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwayansuRanjanPradhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img width="85%" src="https://streak-stats.demolab.com?user=SwayansuRanjanPradhan&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=7B2FF7&currStreakLabel=00D4FF" />
 
 </div>
 
 ---
 
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
+
 <div align="center">
 
-⭐ *Thanks for visiting. Let’s build something useful together.*
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SwayansuRanjanPradhan&bg_color=0d1117&color=00d4ff&line=7b2ff7&point=ffffff&area=true&hide_border=true" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=120&section=footer" alt="" />
+---
+
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<table align="center">
+<tr>
+<td width="50%">
+
+<h3 align="center">🤖 AskMyPDF</h3>
+
+<p align="center">
+AI-powered PDF question answering application using RAG, Ollama, FAISS and Flask.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask"/>
+<img src="https://img.shields.io/badge/AI-7B2FF7?style=flat-square"/>
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center">🌿 Plant Disease Detection</h3>
+
+<p align="center">
+Deep learning application for plant disease classification using EfficientNet.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow"/>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3 align="center">👨‍💼 HRMS</h3>
+
+<p align="center">
+Human Resource Management System with employee, attendance, salary and leave management.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql"/>
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center">📞 LENDEN IVR</h3>
+
+<p align="center">
+IVR bulk calling management portal with API integration and database management.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🌐 LET'S CONNECT</h2>
+
+<p align="center">
+
+<a href="https://github.com/SwayansuRanjanPradhan">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+<h3>💜 THINK. BUILD. LEARN. REPEAT.</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D4FF,100:090979&height=120&section=footer" />
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ If you like my work, consider giving my repositories a star!
+
+</div>
